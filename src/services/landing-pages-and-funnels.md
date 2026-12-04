@@ -4,7 +4,7 @@ order: 3
 navTitle: Landing pages & funnels
 teaser: Funnels and lead forms that deliver every lead to you.
 serviceType: Landing page and sales funnel development
-title: "Landing Pages, Sales Funnels & Lead Forms | Barkley Santo"
+title: "Landing Pages, Sales Funnels & Lead Forms | Barkley Santo Web Design"
 description: "Landing pages, sales funnels and lead forms for small businesses on ClickFunnels, GoHighLevel, Leadpages or custom, with leads sent to your inbox or CRM."
 eyebrow: "// LANDING PAGES & FUNNELS"
 h1: 'Landing pages and funnels that turn clicks into <span class="hl">customers</span>.'

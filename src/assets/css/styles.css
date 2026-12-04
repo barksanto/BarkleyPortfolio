@@ -212,6 +212,7 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 .footer { border-top: 1px solid var(--line); padding: 56px 0 28px; background: var(--bg-alt); }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; }
 .footer-brand p { color: var(--muted); font-size: 14px; line-height: 1.6; margin-top: 12px; max-width: 300px; }
+.footer-brand .footer-name { color: var(--ink); font-weight: 600; font-size: 15px; margin-top: 10px; }
 .footer h2 { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--lime); margin-bottom: 14px; }
 .footer-grid nav, .footer-grid > div:last-child { display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
 .footer-grid nav a, .footer-grid > div:last-child a { color: var(--muted); overflow-wrap: anywhere; }

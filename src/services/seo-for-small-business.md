@@ -4,7 +4,7 @@ order: 2
 navTitle: SEO for small business
 teaser: Technical, on-page and local SEO that helps customers find you.
 serviceType: Search engine optimization
-title: "SEO for Small Business: Technical & Local SEO | Barkley Santo"
+title: "SEO for Small Business: Technical & Local SEO | Barkley Santo Web Design"
 description: "Practical SEO for small and new businesses: technical SEO, local search, Google Business Profile, site speed and content that helps customers find you."
 eyebrow: "// SEO FOR SMALL BUSINESS"
 h1: 'SEO for small businesses that want to <span class="hl">get found</span>.'

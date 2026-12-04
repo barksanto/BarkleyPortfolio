@@ -4,7 +4,7 @@ order: 4
 navTitle: AI for small business
 teaser: Practical AI automations that save you real time.
 serviceType: AI integration and automation
-title: "AI Integration & Automation for Small Business | Barkley Santo"
+title: "AI Integration & Automation for Small Business | Barkley Santo Web Design"
 description: "Practical AI integrations and automations for small businesses, from lead handling to content workflows, built by a developer who trains AI models."
 eyebrow: "// AI FOR SMALL BUSINESS"
 h1: 'Practical AI for small businesses, <span class="hl">without the hype</span>.'

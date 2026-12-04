@@ -4,7 +4,7 @@ order: 5
 navTitle: Web app development
 teaser: Portals, booking tools and dashboards built for your business.
 serviceType: Custom web application development
-title: "Custom Web App Development for Small Business | Barkley Santo"
+title: "Custom Web App Development for Small Business | Barkley Santo Web Design"
 description: "Custom web apps for small and mid-sized businesses: client portals, booking tools, dashboards and integrations built with React, TypeScript, Node.js and PHP."
 eyebrow: "// WEB APP DEVELOPMENT"
 h1: 'Custom web apps built around <span class="hl">how your business works</span>.'

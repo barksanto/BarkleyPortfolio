@@ -5,7 +5,7 @@ navTitle: Asheville web design
 teaser: Websites and local SEO for Asheville and Western NC businesses.
 serviceType: Website design and local SEO
 areaServed: ["Asheville, NC", "Hendersonville, NC", "Black Mountain, NC", "Weaverville, NC", "Western North Carolina"]
-title: "Asheville Web Design & SEO for Small Businesses | Barkley Santo"
+title: "Asheville Web Design & SEO for Small Businesses | Barkley Santo Web Design"
 description: "Asheville, NC web designer building fast, modern websites and local SEO for small businesses across Western North Carolina. Get a free site review."
 eyebrow: "// ASHEVILLE, NC WEB DESIGN"
 h1: 'Web design and SEO for <span class="hl">Asheville</span> small businesses.'

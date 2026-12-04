@@ -20,7 +20,7 @@
       {
         "@type": "ProfessionalService",
         "@id": "{{ businessId }}",
-        "name": "Barkley Santo: Web Design & Development",
+        "name": "Barkley Santo Web Design",
         "url": "{{ site.url }}/",
         "image": "{{ site.ogImage }}",
         "email": "{{ site.email }}",
@@ -60,7 +60,7 @@
         "serviceType": {{ serviceType | dump | safe }},
         "description": {{ description | dump | safe }},
         "url": "{{ site.url }}{{ page.url }}",
-        "provider": { "@type": "ProfessionalService", "@id": "{{ businessId }}", "name": "Barkley Santo: Web Design & Development", "url": "{{ site.url }}/" },
+        "provider": { "@type": "ProfessionalService", "@id": "{{ businessId }}", "name": "Barkley Santo Web Design", "url": "{{ site.url }}/" },
         "areaServed": {% if areaServed %}{{ areaServed | dump | safe }}{% else %}["United States", "Worldwide"]{% endif %},
         "audience": { "@type": "BusinessAudience", "audienceType": "Small and mid-sized businesses" }
       },

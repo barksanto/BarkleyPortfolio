@@ -4,7 +4,7 @@ order: 1
 navTitle: Small business websites
 teaser: Custom, mobile-first websites built to win customers.
 serviceType: Website design and development
-title: "Small Business Website Design | Barkley Santo"
+title: "Small Business Website Design | Barkley Santo Web Design"
 description: "Custom, mobile-first website design for small and new businesses. Fast, SEO-ready websites built to turn visitors into customers. Get a free site review."
 eyebrow: "// SMALL BUSINESS WEBSITE DESIGN"
 h1: 'Website design for small businesses that want <span class="hl">more customers</span>.'

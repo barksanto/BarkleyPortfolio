@@ -67,7 +67,7 @@ if (form) {
       status.textContent = "Thanks! Your message is on its way, and I'll be in touch soon. 🚀"
     } catch {
       status.classList.add("err")
-      status.textContent = "Something went wrong. Please try again or email barkley.santo@gmail.com."
+      status.textContent = "Something went wrong. Please try again or email hello@barkleysanto.com."
     } finally {
       submit.disabled = false
     }

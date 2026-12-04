@@ -37,6 +37,14 @@ if ("IntersectionObserver" in window) {
 // Contact form (Formspree) without leaving the page
 const form = document.getElementById("contact-form")
 
+// Links such as the pricing card pick their service in the form
+document.querySelectorAll("[data-service]").forEach((link) => {
+  link.addEventListener("click", () => {
+    const select = form && form.querySelector("select[name=service]")
+    if (select) select.value = link.dataset.service
+  })
+})
+
 if (form) {
   const status = form.querySelector(".status")
   const submit = form.querySelector("button[type=submit]")
@@ -59,7 +67,7 @@ if (form) {
       status.textContent = "Thanks! Your message is on its way, and I'll be in touch soon. 🚀"
     } catch {
       status.classList.add("err")
-      status.textContent = "Something went wrong. Please try again or email barkley.santo@gmail.com."
+      status.textContent = "Something went wrong. Please try again or email hello@barkleysanto.com."
     } finally {
       submit.disabled = false
     }
